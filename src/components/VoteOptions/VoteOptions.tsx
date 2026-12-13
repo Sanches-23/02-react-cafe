@@ -1,6 +1,6 @@
 import clsx from "clsx";
 import styles from "./VoteOptions.module.css";
-import type {VoteType} from "@/types/votes.ts";
+import type {VoteType} from "@/types/votes";
 
 type VoteOptionsProps = {
     onVote: (type: VoteType) => void;
